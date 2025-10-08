@@ -1,0 +1,2 @@
+[console_scripts]
+pid_heart_drawer = heart_controller.pid_heart_drawer:main

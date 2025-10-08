@@ -1,0 +1,24 @@
+[0.647s] Invoking command in '/home/line/ros2_ws/src/heart_controller': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/line/ros2_ws/build/heart_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/line/ros2_ws/install/heart_controller/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/heart_controller build --build-base /home/line/ros2_ws/build/heart_controller/build install --record /home/line/ros2_ws/build/heart_controller/install.log --single-version-externally-managed install_data
+[0.873s] running egg_info
+[0.882s] writing ../../build/heart_controller/heart_controller.egg-info/PKG-INFO
+[0.882s] writing dependency_links to ../../build/heart_controller/heart_controller.egg-info/dependency_links.txt
+[0.882s] writing entry points to ../../build/heart_controller/heart_controller.egg-info/entry_points.txt
+[0.882s] writing requirements to ../../build/heart_controller/heart_controller.egg-info/requires.txt
+[0.882s] writing top-level names to ../../build/heart_controller/heart_controller.egg-info/top_level.txt
+[0.901s] reading manifest file '../../build/heart_controller/heart_controller.egg-info/SOURCES.txt'
+[0.902s] writing manifest file '../../build/heart_controller/heart_controller.egg-info/SOURCES.txt'
+[0.902s] running build
+[0.902s] running build_py
+[0.902s] copying heart_controller/pid_heart_drawer.py -> /home/line/ros2_ws/build/heart_controller/build/lib/heart_controller
+[0.902s] running install
+[0.905s] running install_lib
+[0.915s] copying /home/line/ros2_ws/build/heart_controller/build/lib/heart_controller/pid_heart_drawer.py -> /home/line/ros2_ws/install/heart_controller/lib/python3.12/site-packages/heart_controller
+[0.916s] byte-compiling /home/line/ros2_ws/install/heart_controller/lib/python3.12/site-packages/heart_controller/pid_heart_drawer.py to pid_heart_drawer.cpython-312.pyc
+[0.917s] running install_data
+[0.917s] running install_egg_info
+[0.928s] removing '/home/line/ros2_ws/install/heart_controller/lib/python3.12/site-packages/heart_controller-0.0.0-py3.12.egg-info' (and everything under it)
+[0.928s] Copying ../../build/heart_controller/heart_controller.egg-info to /home/line/ros2_ws/install/heart_controller/lib/python3.12/site-packages/heart_controller-0.0.0-py3.12.egg-info
+[0.929s] running install_scripts
+[1.000s] Installing pid_heart_drawer script to /home/line/ros2_ws/install/heart_controller/lib/heart_controller
+[1.001s] writing list of installed files to '/home/line/ros2_ws/build/heart_controller/install.log'
+[1.026s] Invoked command in '/home/line/ros2_ws/src/heart_controller' returned '0': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/line/ros2_ws/build/heart_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/line/ros2_ws/install/heart_controller/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/heart_controller build --build-base /home/line/ros2_ws/build/heart_controller/build install --record /home/line/ros2_ws/build/heart_controller/install.log --single-version-externally-managed install_data

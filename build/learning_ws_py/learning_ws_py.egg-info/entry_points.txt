@@ -1,0 +1,2 @@
+[console_scripts]
+helloworld = learning_ws_py.node_helloworld:main
